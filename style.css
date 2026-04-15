@@ -12,6 +12,10 @@ ol {
     list-style: none;
 }
 
+body {
+    overflow-x: hidden;
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -51,6 +55,12 @@ header {
 .btn-outline:hover {
     background-color: #4caf4f;
     color: white;
+}
+
+.btns{
+    display: flex;
+    align-items: center;
+    gap: 20px;
 }
 
 .btn {
@@ -245,3 +255,402 @@ nav a:hover {
     max-width: 230px;
 }
 
+/* frame */
+
+.frame {
+    display: flex;
+    align-items: center;
+    margin: 45px;
+}
+
+.frame_img {
+    width: 100%;
+    height: 100%;
+}
+
+.frame_info {
+    margin-left: 48px;
+}
+
+.frame_info h1 {
+    font-size: 36px;
+    max-width: 500px;
+    font-weight: 600;
+    line-height: 44px;
+    color: #4d4d4d;
+    margin-bottom: 16px;
+}
+
+.frame_info p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #717171;
+    margin-bottom: 30px;
+}
+
+/* local */
+
+.local {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1440px;
+    padding: 64px 144px;
+    background-color: #f5f7fa;
+}
+
+.local_text h1 {
+    font-size: 36px;
+    max-width: 400px;
+    font-weight: 600;
+    line-height: 44px;
+}
+
+.local_text span {
+    color: #4caf4f;
+}
+
+.local_text p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #717171;
+}
+
+.local_info {
+    display: flex;
+    max-width: 400px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.local_cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.local_cards h1 {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #4d4d4d;
+}
+
+.local_cards p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+/* Tesla */
+
+.tesla {
+    display: flex;
+    gap: 80px;
+}
+
+.tesla_info p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #717171;
+}
+
+.tesla_info h4 {
+    color: #4caf4f;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    margin-block: 15px;
+}
+
+.company {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 32px;
+}
+
+.company p {
+    color: #4caf4f;
+    font-size: 18px;
+    line-height: 20px;
+    font-weight: 400;
+    transition: 0.4s;
+}
+
+.company p:hover {
+    border-bottom: 1px solid #4caf4f;
+    cursor: pointer;
+}
+
+.marketing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.marketing_info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.marketing_info h1 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600;
+    color: #4d4d4d;
+
+}
+
+.marketing_info p {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #717171;
+    max-width: 600px;
+    margin-block: 10px;
+    text-align: center;
+}
+
+.marketing_card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.cards_info {
+    width: 250px;
+    height: auto;
+    text-align: center;
+    margin: 0 auto;
+
+    padding: 16px;
+    border-radius: 8px;
+    background-color: #f5f7fa;
+    position: relative;
+    top: -60px;
+}
+
+.cards_info h5 {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #717171;
+    margin-bottom: 20px;
+}
+
+.cards_info p {
+    color: #4caf4f;
+}
+
+.fot_top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.fot_top h1 {
+    font-size: 64px;
+    line-height: 76px;
+    font-weight: 600;
+    max-width: 700px;
+    text-align: center;
+    margin-bottom: 33px;
+}
+
+/* --------footer----------- */
+
+footer {
+    padding: 64px 165px;
+    background-color: #263238;
+}
+
+.footers {
+    display: flex;
+    gap: 130px;
+}
+
+.foter_links p {
+    font-size: 14px;
+    max-width: 180px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #f5f7fa;
+    margin-block: 40px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.links img {
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    border-radius: 100%;
+    background-color: #3C474C;
+}
+
+.foter_avtor {
+    display: flex;
+    gap: 40px;
+}
+
+.avtor h1 {
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.avtor p {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: #f5f7fa;
+    margin-bottom: 12px;
+    transition: 0.5s;
+}
+
+.avtor p:hover {
+    cursor: pointer;
+    border-bottom: 1px solid #f5f7fa;
+}
+
+.avtor input {
+    outline: none;
+    background-color: #515B60;
+    border: none;
+    color: #ffffff;
+    padding: 9px 12px;
+    border-radius: 8px;
+}
+
+.avtor input::placeholder {
+    color: #ffffff;
+}
+
+
+/* --------------------media ------------------------------ */
+
+
+/* Planshet va kichik noutbuklar uchun (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .container {
+        padding-inline: 20px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .intro__main, .frame, .local, .tesla, .footers {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .intro__info h1 {
+        font-size: 45px;
+    }
+
+    .comm_card, .marketing_card {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+/* Mobil telefonlar uchun (max-width: 768px) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .btns{
+        flex-direction: column;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .intro__info h1 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .intro__info p {
+        font-size: 14px;
+    }
+
+    .client_img {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .local {
+        padding: 40px 20px;
+    }
+
+    .local_info {
+        justify-content: center;
+    }
+
+    .fot_top h1 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .foter_avtor {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .foter_links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .frame_info {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .btn, .btn-outline {
+        width: 100%; 
+        font-size: 16px;
+    }
+
+    .comm_cards {
+        width: 100%; 
+    }
+
+    .cards_info {
+        width: 90%;
+        top: -30px; 
+    }
+}
